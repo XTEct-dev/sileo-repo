@@ -1,0 +1,8 @@
+Origin: XTEct Repo
+Label: XTEct Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: XTEct-dev's Sileo repo

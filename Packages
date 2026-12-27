@@ -1,0 +1,15 @@
+Package: dev.parge.ixte
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: parge-dev
+Depends: firmware (>= 16.0), uikittools
+Filename: debs/ixte_1.0.3_iphoneos-arm64.deb
+Size: 101140
+MD5sum: b1909793a8f9d1fbea46e3673091809f
+SHA1: 8bc40be9636f1c40c7c677b58c4ebeaf7c0499c8
+SHA256: 360a9c62e4af072f102ad2b6b1a861815dc3fa19c33e6718baf350c732ee2434
+Section: Utilities
+Description: iXTE Tools for iOS
+Author: parge-dev
+Name: iXTE Tools
+
