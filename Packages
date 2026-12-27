@@ -13,3 +13,18 @@ Description: iXTE Tools for iOS
 Author: parge-dev
 Name: iXTE Tools
 
+Package: dev.parge.ixte
+Version: 1.0.3-4
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Depends: firmware (>= 16.0), preferenceloader
+Filename: debs/ixte_1.0.3-4_iphoneos-arm64.deb
+Size: 108636
+MD5sum: c27f7241bf06caae206b8bef9af00d9f
+SHA1: 8ba1f1ff4e73e50087b648d106070d891e8bd6e4
+SHA256: 1290be6e82d1965596d8044bd377efee1ba730ad7916084468977e5f0ef42f36
+Section: Tweaks
+Description: iXTE Tools inside Settings
+Author: XTEct-dev
+Name: iXTE Tools
+
