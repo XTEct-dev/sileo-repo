@@ -5,4 +5,7 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: XTEct-dev's repo
+Description: XTEct-dev's Sileo repo
+SHA256:
+ 00f842b7c4cd48e61586c2a0d7d5929e85c57368878296dc07eb880d2fea0df7 436 Packages
+ 5a87fbe3f7ff3bfb01f987b67634297dfd5f6717f9a8dc43f09e513bf9ffdc62 340 Packages.gz
