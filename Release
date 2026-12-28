@@ -7,5 +7,5 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: XTEct-dev's Sileo repo
 SHA256:
- 8603d74bfda19f18fb67f0f01156950c58eae589a93f114dc49d0d43eebdfe23 5484 Packages
- 6d42e0d35231644718f1db0f8f08f6ed0d7fba3a5f5341036f99306430a723a3 1800 Packages.gz
+ 47fa1513fa946820f34afd868186de579d0320f7f2abbe9efc01223b50bbc917 5484 Packages
+ 2e62052bdf454feab51fc57951e2c085d0c51a583f4f5662e9ab0bd86c1f95eb 1799 Packages.gz
