@@ -1,3 +1,18 @@
+Package: dev.parge.colortheme
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Depends: firmware (>= 16.0), ellekit, preferenceloader, uikittools
+Filename: debs/colortheme_1.0_iphoneos-arm64.deb
+Size: 13964
+MD5sum: 673a32fc1e378f8116d09c1e255c8027
+SHA1: 9cb1566259f69d6e2a48db7a8cf35883253e3b91
+SHA256: 6ff9f3b8f67bd7c36989f5a9c18897e1810d93c03293c84331dffedc63086143
+Section: Tweaks
+Description: Any accent color, with the libColorTheme library
+Author: XTEct-dev
+Name: Color Theme
+
 Package: dev.parge.ixte
 Version: 1.0.3
 Architecture: iphoneos-arm64
