@@ -154,6 +154,22 @@ Description: Extra options when you hold down an app
 Author: XTEct-dev
 Name: MoreMenuOptions
 
+Package: dev.xtect-dev.hidedock
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Installed-Size: 88
+Depends: firmware (>= 16.0), ellekit
+Filename: debs/dev.xtect-dev.hidedock_1.0.0_iphoneos-arm64.deb
+Size: 2746
+MD5sum: 4755138b586e0b80f4cb4186aa277866
+SHA1: 028aa54c4cbefb7be700ffa86474c8b44bd92e1f
+SHA256: 1f1e11659a85c88c9ccb13633f54bf7db1cbe8964922623655886de736510c48
+Section: Tweaks
+Description: Completely hides the iPadOS Dock.
+Author: XTEct-dev
+Name: HideDock
+
 Package: dev.xtect-dev.ipaddrop
 Version: 1.0.8
 Architecture: iphoneos-arm64
