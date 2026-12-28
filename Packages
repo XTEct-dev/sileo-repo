@@ -155,16 +155,16 @@ Author: XTEct-dev
 Name: MoreMenuOptions
 
 Package: dev.xtect-dev.ipaddrop
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm64
 Maintainer: XTEct-dev
 Installed-Size: 168
 Depends: mobilesubstrate | ellekit
-Filename: debs/dev.xtect-dev.ipaddrop_1.0.6_iphoneos-arm64.deb
-Size: 8620
-MD5sum: 4b7a6fa3b3e52ddcfb595a8a54ebb607
-SHA1: 281e66bad841d1a8f1f7ad82c5f2f60b2e5c751d
-SHA256: ed856827d6196bc7640ec9308ca72fec7768b7ca5ffce95b28bdb55393bde395
+Filename: debs/dev.xtect-dev.ipaddrop_1.0.7_iphoneos-arm64.deb
+Size: 8026
+MD5sum: 93be7bc167ab3794dae26537a3f616fe
+SHA1: cda9ce937b3febca8c3e5a14ae64e80b6e41dd62
+SHA256: 68bea40815f374cf0a1ce41d25f0d810fc0951c984450f11ae12062679d199f3
 Section: Tweaks
 Description: Shake your iPad 6 to drop and bounce home screen icons.
 Author: XTEct-dev
