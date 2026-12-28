@@ -74,18 +74,18 @@ Author: XTEct-dev
 Name: JB Menu
 
 Package: dev.parge.libcolortheme
-Version: 1.0
+Version: 1.0-2
 Architecture: iphoneos-arm64
 Maintainer: XTEct-dev
 Depends: firmware (>= 16.0)
 Breaks: dev.parge.colortheme (<< 1.1)
 Replaces: dev.parge.colortheme (<< 1.1)
-Filename: debs/libcolortheme_1.0_iphoneos-arm64.deb
-Size: 3980
-MD5sum: f14c8d1ae78d6920c83ed6646aa04065
-SHA1: 3427af3eee8c120e88aa9a0f53d056c94b6c45aa
-SHA256: 68c2c4595a5cdf71c716f68cf658ba7d134007a31d6f92c775e3cc5c6b08cd6f
-Section: Development
+Filename: debs/libcolortheme_1.0-2_iphoneos-arm64.deb
+Size: 3972
+MD5sum: ae62d612138cbb4bd74071a3b7674a11
+SHA1: 03d0c918f02a53f038511986281da83ce366c63f
+SHA256: 3bc06a864ce10e6c0df6ec01d4974624621d331a025590f44fa3c481890bf6c6
+Section: Libraries
 Description: Library for saving and reading a theme color
 Author: XTEct-dev
 Name: libColorTheme
