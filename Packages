@@ -58,3 +58,20 @@ Description: Respring and shortcuts in Settings
 Author: XTEct-dev
 Name: JB Menu
 
+Package: dev.parge.moremenuoptions
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Depends: firmware (>= 16.0), ellekit
+Conflicts: dev.parge.holdmenu
+Replaces: dev.parge.holdmenu
+Filename: debs/moremenuoptions_1.0_iphoneos-arm64.deb
+Size: 7040
+MD5sum: 4b642ace070a1cceef71be3f9cbd6470
+SHA1: 0b49b299cd3fb75d128c6e58102a3eb7970eb625
+SHA256: 9871d6c4563ba944192878c374c92d3191fe60f16a68a62234171f89cbfa5a07
+Section: Tweaks
+Description: Extra options when you hold down an app
+Author: XTEct-dev
+Name: MoreMenuOptions
+
