@@ -1,4 +1,20 @@
-Package: dev.xtect-dev.colortheme
+Package: com.you.ipaddrop
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 92
+Depends: mobilesubstrate | ellekit
+Filename: debs/com.you.ipaddrop_1.0.0-1+debug_iphoneos-arm64.deb
+Size: 6330
+MD5sum: b9f0673f66753358c14d1624a3050d7b
+SHA1: f1f4ec8d8453dd03547a61bb3e9d176d825858d9
+SHA256: c81cdc5919a0e2be8cae0d2f7e5b93abc0df67eab2c2b1f365982c0b0a5722d5
+Section: Tweaks
+Description: Shake your iPad 6 to drop and bounce home screen icons.
+Author: You
+Name: iPadDrop
+
+Package: dev.parge.colortheme
 Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: XTEct-dev
@@ -13,7 +29,7 @@ Description: Any accent color, with the libColorTheme library
 Author: XTEct-dev
 Name: Color Theme
 
-Package: dev.xtect-dev.colortheme
+Package: dev.parge.colortheme
 Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: XTEct-dev
@@ -28,7 +44,7 @@ Description: Any accent color, with the libColorTheme library
 Author: XTEct-dev
 Name: Color Theme
 
-Package: dev.xtect-dev.colortheme
+Package: dev.parge.colortheme
 Version: 1.3
 Architecture: iphoneos-arm64
 Maintainer: XTEct-dev
@@ -43,7 +59,7 @@ Description: Any accent color, with the libColorTheme library
 Author: XTEct-dev
 Name: Color Theme
 
-Package: dev.xtect.ixte
+Package: dev.parge.ixte
 Version: 1.0.3
 Architecture: iphoneos-arm64
 Maintainer: parge-dev
@@ -55,7 +71,7 @@ SHA1: 8bc40be9636f1c40c7c677b58c4ebeaf7c0499c8
 SHA256: 360a9c62e4af072f102ad2b6b1a861815dc3fa19c33e6718baf350c732ee2434
 Section: Utilities
 Description: iXTE Tools for iOS
-Author: XTEct
+Author: parge-dev
 Name: iXTE Tools
 
 Package: dev.parge.ixte
