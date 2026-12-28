@@ -75,3 +75,20 @@ Description: Extra options when you hold down an app
 Author: XTEct-dev
 Name: MoreMenuOptions
 
+Package: dev.parge.moremenuoptions
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Depends: firmware (>= 16.0), ellekit
+Conflicts: dev.parge.holdmenu
+Replaces: dev.parge.holdmenu
+Filename: debs/moremenuoptions_1.1_iphoneos-arm64.deb
+Size: 7480
+MD5sum: 20b121d56a90f5b836a555eecd773177
+SHA1: 6b97191b8abdc493fe80a6c5a84d1984c0e68cd2
+SHA256: 27c0a1af3e7d6b798ccad011837a25a5e67cb75c2d1c916118346bda36c96969
+Section: Tweaks
+Description: Extra options when you hold down an app
+Author: XTEct-dev
+Name: MoreMenuOptions
+
