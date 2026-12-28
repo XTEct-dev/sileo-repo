@@ -43,3 +43,18 @@ Description: iXTE Tools inside Settings
 Author: XTEct-dev
 Name: iXTE Tools
 
+Package: dev.parge.jbmenu
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: XTEct-dev
+Depends: firmware (>= 16.0), preferenceloader, uikittools
+Filename: debs/jbmenu_1.0_iphoneos-arm64.deb
+Size: 7976
+MD5sum: 71829847522feb235cf27ba3af33437c
+SHA1: 403008747b73a6ac120491dead92668eb2db46ba
+SHA256: 7d61298fa94d860a83417cfe1144dab487eedd1204bcb4e32d6c2cb5b1defe41
+Section: Tweaks
+Description: Respring and shortcuts in Settings
+Author: XTEct-dev
+Name: JB Menu
+
